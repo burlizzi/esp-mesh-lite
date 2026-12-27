@@ -9,6 +9,7 @@ dependencies:
   espressif/qrcode: "^0.1.0"
   espressif/iot_bridge: "*"
   espressif/cmake_utilities: 0.*
+  espressif/cjson: "^1.7.19"
 examples:
   - path: ../../examples/mesh_local_control
   - path: ../../examples/no_router
